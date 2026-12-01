@@ -3,7 +3,7 @@ name: hilom
 
 services:
   db:
-    image: postgres:18
+    image: postgres:19
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${HILOM_DB_NAME:-hilom}
